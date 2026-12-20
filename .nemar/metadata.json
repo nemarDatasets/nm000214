@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "c-VEP dataset from Thielen et al. (2021)",
-  "description": "A code-modulated visual evoked potential (c-VEP) brain-computer interface EEG dataset from 30 healthy participants. Participants fixated on target cells in a 20-symbol grid while all cells flashed with pseudo-random Gold code sequences. EEG was recorded from 8 electrodes with a Biosemi ActiveTwo system. The data support research on reducing BCI calibration, from full training to zero training, using an encoding model based on reconvolution.",
-  "methods_description": "Thirty participants completed 5 blocks of 20 trials (31.5 s each) on a 4x5 calculator grid. Stimuli were luminance-modulated 126-bit Gold codes presented on an iPad Pro at 60 Hz. EEG was recorded at 512 Hz from 8 electrodes (Fpz, Iz, O1, O2, Oz, POz, T7, T8) with a Biosemi ActiveTwo. Analysis used template matching with a reconvolution encoding model and CCA.",
+  "description": "Offline c-VEP dataset from 30 healthy participants who fixated on target cells in a 20-class calculator grid while all cells flashed with pseudo-random Gold code sequences. EEG was recorded at 512 Hz from 8 Biosemi ActiveTwo electrodes over occipital and surrounding sites. The data support the development of a calibration-free (zero-training) code-modulated visual evoked potential BCI built on a reconvolution encoding model. This record is a derivative version of the original Radboud deposit.",
+  "methods_description": "Thirty participants completed 5 blocks of 20 trials (31.5 s each) in which they fixated on a cued target in a 4x5 grid. Stimuli were luminance-modulated 126-bit Gold codes presented on an iPad Pro at 60 Hz. EEG was recorded with 8 sintered Ag/AgCl active electrodes (Biosemi ActiveTwo, CMS/DRL reference) at 512 Hz.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,18 +14,16 @@
   },
   "keywords": [
     {
-      "term": "brain-computer interface"
+      "term": "EEG"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "brain-computer interface"
     },
     {
       "term": "code-modulated visual evoked potentials"
     },
     {
-      "term": "EEG"
+      "term": "c-VEP"
     },
     {
       "term": "reconvolution"
@@ -87,18 +85,20 @@
     "eeg"
   ],
   "sizes": [
-    "2.98 GB (452 files)"
+    "4.68 GB (902 files)"
   ],
   "formats": [
-    ".bdf",
+    ".eeg",
     ".gdf",
     ".json",
     ".loc",
     ".mat",
     ".md",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "e28b1e6cb3e6802e1b7d1113b3da24b984ddc5b4a6512d0cc6c57a3e1d662e5c"
+  "source_hash": "744d353cab80ee9bfb25c31528f7aa6e6de86d087c9c410ad7ce4829c046393e"
 }
