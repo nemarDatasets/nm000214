@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "c-VEP dataset from Thielen et al. (2021)",
-  "description": "This dataset contains 8-channel EEG recordings from 30 healthy participants performing a code-modulated visual evoked potential (c-VEP) brain-computer interface task. Participants fixated on target cells in a 20-symbol grid while all cells flashed with pseudo-random Gold code sequences. The data support the development of calibration-free (zero-training) BCIs using a reconvolution-based encoding model, compared against traditional ERP template matching.",
-  "methods_description": "EEG was recorded at 512 Hz from 8 Ag/AgCl electrodes (Biosemi ActiveTwo) while 30 participants completed 5 blocks of 20 trials, each 31.5 s long. Stimuli were luminance-modulated 126-bit Gold codes presented on an iPad Pro at 60 Hz in a 4x5 calculator grid. Analysis used template-matching with a reconvolution encoding model under four training regimes, with 2-30 Hz band-pass filtering and downsampling to 120 Hz.",
+  "description": "A code-modulated visual evoked potential (c-VEP) brain-computer interface EEG dataset from 30 healthy participants. Participants fixated on target cells in a 20-symbol grid while all cells flashed with pseudo-random Gold code sequences. EEG was recorded from 8 electrodes with a Biosemi ActiveTwo system. The data support research on reducing BCI calibration, from full training to zero training, using an encoding model based on reconvolution.",
+  "methods_description": "Thirty participants completed 5 blocks of 20 trials (31.5 s each) on a 4x5 calculator grid. Stimuli were luminance-modulated 126-bit Gold codes presented on an iPad Pro at 60 Hz. EEG was recorded at 512 Hz from 8 electrodes (Fpz, Iz, O1, O2, Oz, POz, T7, T8) with a Biosemi ActiveTwo. Analysis used template matching with a reconvolution encoding model and CCA.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,28 +14,29 @@
   },
   "keywords": [
     {
+      "term": "brain-computer interface"
+    },
+    {
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "Evoked Potentials, Visual",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
-    },
-    {
       "term": "code-modulated visual evoked potentials"
+    },
+    {
+      "term": "EEG"
     },
     {
       "term": "reconvolution"
     },
     {
       "term": "zero training"
+    },
+    {
+      "term": "Evoked Potentials, Visual",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
     }
   ],
   "related_identifiers": [
@@ -99,5 +100,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "232fac094e93dcfba040e48e11a55a3cd33673c47fa68c205cd7ab917f4317db"
+  "source_hash": "e28b1e6cb3e6802e1b7d1113b3da24b984ddc5b4a6512d0cc6c57a3e1d662e5c"
 }
