@@ -25,11 +25,9 @@
 	},
 	"Description": "Event annotations for cvep task (0.0, 1.0).",
 	"StimulusPresentation": {
-		"StimulusType": "visual",
-		"StimulusModalities": [
-			"visual"
-		],
-		"PrimaryModality": "visual",
-		"Environment": "indoor"
+		"display": "12.9 inch iPad Pro (Apple Inc.)",
+		"refresh_rate": "60 Hz",
+		"resolution": "1920 x 1080 pixels",
+		"viewing_distance": "60 cm"
 	}
 }
